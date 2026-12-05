@@ -1,0 +1,7 @@
+# Arduino / IDE temporary files
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+build/
