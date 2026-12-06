@@ -30,3 +30,7 @@ baby-esp32d-os/
 ├── .gitignore
 └── README.md
 ```
+
+---
+
+For more inquiries, please contact me via LinkedIn: https://www.linkedin.com/in/phuc-phan-473995388/ or via Email: thienphuc.phan@outlook.com
